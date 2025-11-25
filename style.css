@@ -9,9 +9,9 @@ font-size:small;
     display: flex;
     word-spacing: 0;
     text-decoration:wavy;
+    height: 100vh;
     justify-content: center;
     align-items: center;
-    min-height: 200vh;
     padding-top: 40px;
     background: url("flowwer\ p.jpeg")center/cover no-repeat;
 }
@@ -36,18 +36,18 @@ font-size:small;
     margin-bottom: 10px;
 }
 .add-task input{
-    color: white;
+    color: rgb(9, 9, 9);
     flex: 1;
     padding: 10px;
     font-size: large;
     border-radius: 50px;
-    border: 1px solid #cac8c8;
-    background-color:#070707b7;
+  border: none;
+    background-color:#fcfcfc6f;
     outline: none;
 }
 .add-task button{
+    border: none;
     padding: 10px 15px;
-    border: 1px solid rgb(249, 248, 249);
     background:#6e43528a;
     color:rgb(7, 7, 7) ; 
     border-radius: 50px;
@@ -66,8 +66,8 @@ font-size:small;
     width: 100%;
     padding: 10px;
     border-radius: 20px;
-    background-color:#070707b7 ;
-    border: 1px solid #aaa;
+    background-color:#fcfcfc6f;
+ border: none;
     outline: none;
 }
 .filtters{
@@ -78,10 +78,10 @@ font-size:small;
 .filtterbtn{
     background:#6e43528a;
     color:rgb(6, 6, 6) ; 
+     border: none;
     border-radius: 50px;
     cursor: pointer;
     transition:0.3s ;
- border: 1px solid rgb(249, 248, 249);
     padding: 5px;
      transition:0.3s ;
 }
@@ -106,9 +106,9 @@ font-size:small;
     padding: 5px;
     margin-top: 15px;
     border-radius: 20px;
-    border:1px solid rgb(249, 248, 249);
     color:rgb(5, 5, 5) ;
     background:#6e43528a;
+     border: none;
     cursor: pointer;
     transition:0.3s
 }
