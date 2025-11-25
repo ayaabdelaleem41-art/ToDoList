@@ -1,0 +1,144 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+font-size:small;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    word-spacing: 0;
+    text-decoration:wavy;
+    justify-content: center;
+    align-items: center;
+    min-height: 200vh;
+    padding-top: 40px;
+    background: url("flowwer\ p.jpeg")center/cover no-repeat;
+}
+.todo-container{
+    width: 400px;
+    padding: 20px;
+    background: rgba(152, 150, 150, 0.384);
+    border-radius: 50px;
+    backdrop-filter: blur(2px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.735);
+}
+.title{
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #030303f3;
+    text-shadow:  4px 4px 20px  rgb(243, 241, 241);
+}
+.add-task{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+.add-task input{
+    color: white;
+    flex: 1;
+    padding: 10px;
+    font-size: large;
+    border-radius: 50px;
+    border: 1px solid #cac8c8;
+    background-color:#070707b7;
+    outline: none;
+}
+.add-task button{
+    padding: 10px 15px;
+    border: 1px solid rgb(249, 248, 249);
+    background:#6e43528a;
+    color:rgb(7, 7, 7) ; 
+    border-radius: 50px;
+    cursor: pointer;
+    transition:0.3s ;
+}
+.add-task button:hover{
+    background: #070707b7;
+       transform: scale(1.05);
+}
+.searsh-box{
+    margin-bottom: 15px;
+}
+.searsh-box input{
+    color: white;
+    width: 100%;
+    padding: 10px;
+    border-radius: 20px;
+    background-color:#070707b7 ;
+    border: 1px solid #aaa;
+    outline: none;
+}
+.filtters{
+    flex: 1;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+.filtterbtn{
+    background:#6e43528a;
+    color:rgb(6, 6, 6) ; 
+    border-radius: 50px;
+    cursor: pointer;
+    transition:0.3s ;
+ border: 1px solid rgb(249, 248, 249);
+    padding: 5px;
+     transition:0.3s ;
+}
+.filtterbtn:hover{
+      background:#070707b7 ;
+         transform: scale(1.05);
+}
+.counters{
+    color:rgb(7, 7, 7);
+    background-color:rgba(152, 150, 150, 0.114) ;
+    padding: 10px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    font-size:20px ;
+    text-align: center;
+}
+#taskList{
+    list-style: none;
+}
+.ClaerAllBtn{
+    width: 100%;
+    padding: 5px;
+    margin-top: 15px;
+    border-radius: 20px;
+    border:1px solid rgb(249, 248, 249);
+    color:rgb(5, 5, 5) ;
+    background:#6e43528a;
+    cursor: pointer;
+    transition:0.3s
+}
+.ClaerAllBtn:hover{
+   background: #070707b7;
+      transform: scale(1.05);
+}
+/* استايل زرار الدليت */
+.delete {
+    background-color: #020202ad;
+
+    color: white;
+    margin-left: 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+/* لما تقربي بالماوس */
+.delete:hover {
+    background-color: #060606cf;
+    transform: scale(1.05);
+}
+footer {
+  position: absolute;
+  bottom: 10px;
+  width: 100%;
+  text-align: center;
+  font-size: 16px;
+  color: #f8f7f75a;
+  font-weight: 500;
+}

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My To Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="todo-container">
+        <h1 class="title">My To Do List</h1>
+        <div class="add-task">
+            <input type="text" id="textInput" placeholder="Add a New task">
+            <button id="addBtn">Add</button>
+        </div>
+        <div class="searsh-box">
+            <input type="text" id="searshInput" placeholder="Searsh tasks">
+        </div>
+        <div class="filtters">
+            <button class="filtterbtn" data-filtter="All">All</button>
+            <button class="filtterbtn" data-filtter="completed">Completed</button>
+            <button class="filtterbtn" data-filtter="pending">pending</button>
+        </div>
+        <div class="counters">
+            <p>Total:<span id="totalcount">0</span></p>
+        
+        <ul id="taskList"></ul>
+        <button class="ClaerAllBtn">Claer All</button>
+        <script src="script.js"></script>
+    </div>
+      <footer>
+  <p>© 2025 Created by Aya Abdelaleem</p>
+</footer>
+</body>
+</html>
